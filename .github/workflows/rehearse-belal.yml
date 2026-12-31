@@ -1,0 +1,19 @@
+# Manual dry run of the Belal publisher on GitHub. It cannot push: read-only.
+name: rehearse-belal
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild 2027 from the last 2026 release
+        run: |
+          git clone -q https://github.com/techmarkai/belal-dist /tmp/dist
+          git -C /tmp/dist checkout -q b35bbf5
+          python publisher/publish_year.py --dist-repo /tmp/dist --today 2026-12-31 --first-year 2027
+          ls -l /tmp/dist/gaten/packages
