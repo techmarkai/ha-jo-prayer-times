@@ -7,7 +7,7 @@ on:
   schedule:
     - cron: "0 1 * 1 *" # every day in January, 04:00 Amman
     - cron: "0 1 1 * *" # 1st of every month
-    - cron: "30 19 31 12 *" # 31 December, 22:30 Amman
+    - cron: "30 19-23 31 12 *" # 31 December, 22:30 Amman
   workflow_dispatch:
 
 permissions:
@@ -39,3 +39,14 @@ jobs:
           git commit -m "Update prayer times $V"
           git push
           gh release create "v$V" --title "Prayer times $V" --notes "Official times updated from awqaf.gov.jo."
+      # Belal prayer boards download belal/ from this repository. A separate
+      # step because the one above exits early when the data is unchanged.
+      - name: Publish the Belal tables and manual package
+        run: |
+          python publisher/publish_year.py --dist-repo . --folder belal
+          git add belal
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "belal: yearly tables"
+          git push

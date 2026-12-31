@@ -1,0 +1,97 @@
+{
+  "counter": 6,
+  "published": "2026-12-31T19:31:44Z",
+  "schema": 1,
+  "tables": {
+    "jordan.amman": {
+      "path": "tables/2027/jordan.amman.773fedd54a00089522606271793d397eb43f940ab6d05f1c43a12c7398eaa185.btrp",
+      "sha256": "773fedd54a00089522606271793d397eb43f940ab6d05f1c43a12c7398eaa185",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.aqaba": {
+      "path": "tables/2027/jordan.aqaba.1f0551c4b466d029241933f3661bb3ec4147e01d0fe912ddcad0ae3f4dc76785.btrp",
+      "sha256": "1f0551c4b466d029241933f3661bb3ec4147e01d0fe912ddcad0ae3f4dc76785",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.azraq": {
+      "path": "tables/2027/jordan.azraq.b19381f63ddd3a7ca6fff167ac8157a5833e8f01bc46970648df775cfd23b481.btrp",
+      "sha256": "b19381f63ddd3a7ca6fff167ac8157a5833e8f01bc46970648df775cfd23b481",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.central-aghwar": {
+      "path": "tables/2027/jordan.central-aghwar.04f30a5f9e654f9fad67f948358ba192f21ee2d8a97748c2792305a17746afea.btrp",
+      "sha256": "04f30a5f9e654f9fad67f948358ba192f21ee2d8a97748c2792305a17746afea",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.dhiban": {
+      "path": "tables/2027/jordan.dhiban.fd1d3b8b55bcb344dd49d6047f2cb462614cd7f36b764fbc744313b957db0642.btrp",
+      "sha256": "fd1d3b8b55bcb344dd49d6047f2cb462614cd7f36b764fbc744313b957db0642",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.dhulail-hashimiya": {
+      "path": "tables/2027/jordan.dhulail-hashimiya.c06c0b6118e5b5cf4ca92c008c4b36684a6fc4fef3f62fb6a0a9e70db2d6e8c9.btrp",
+      "sha256": "c06c0b6118e5b5cf4ca92c008c4b36684a6fc4fef3f62fb6a0a9e70db2d6e8c9",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.irbid": {
+      "path": "tables/2027/jordan.irbid.dd48cf4baf50a621f9855b49b90ef17f3618a54964b83f7dac0e4ababcd5782d.btrp",
+      "sha256": "dd48cf4baf50a621f9855b49b90ef17f3618a54964b83f7dac0e4ababcd5782d",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.jerash-ajloun": {
+      "path": "tables/2027/jordan.jerash-ajloun.de94f442b89e54b508924e74d934b6da073c40a61f1e2948d9405e9b0fd228f4.btrp",
+      "sha256": "de94f442b89e54b508924e74d934b6da073c40a61f1e2948d9405e9b0fd228f4",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.karak": {
+      "path": "tables/2027/jordan.karak.53b6fed78cd8da620de05488cfdd69483aa378062030db07a1c6e45ef95f976c.btrp",
+      "sha256": "53b6fed78cd8da620de05488cfdd69483aa378062030db07a1c6e45ef95f976c",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.maan": {
+      "path": "tables/2027/jordan.maan.e303f023865165d122468723633fa765b2185c5750907d2ba411767c215e795f.btrp",
+      "sha256": "e303f023865165d122468723633fa765b2185c5750907d2ba411767c215e795f",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.mafraq": {
+      "path": "tables/2027/jordan.mafraq.034e43f12d4d620247349b7781d273ff1f1dc38de65f340fd571561c7a96fd5c.btrp",
+      "sha256": "034e43f12d4d620247349b7781d273ff1f1dc38de65f340fd571561c7a96fd5c",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.northern-aghwar": {
+      "path": "tables/2027/jordan.northern-aghwar.11888c24ced146746a39d9b5b722c18d3b663709b8a7217532a3087602d6e966.btrp",
+      "sha256": "11888c24ced146746a39d9b5b722c18d3b663709b8a7217532a3087602d6e966",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.ruwaished": {
+      "path": "tables/2027/jordan.ruwaished.54175232fbaeb331e0f61fb78705b044ed229d272e41d73a3701b8e0308314b3.btrp",
+      "sha256": "54175232fbaeb331e0f61fb78705b044ed229d272e41d73a3701b8e0308314b3",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.shobak-petra": {
+      "path": "tables/2027/jordan.shobak-petra.10230301b6807a76c5560fb72ce8c90c9ea660e1b01270bf058b3bd0a2ef3005.btrp",
+      "sha256": "10230301b6807a76c5560fb72ce8c90c9ea660e1b01270bf058b3bd0a2ef3005",
+      "size": 5218,
+      "year": 2027
+    },
+    "jordan.tafila": {
+      "path": "tables/2027/jordan.tafila.200a522a95d457d123992a1e2f69e9ede632114d557a4faee7fd3f21bd5387c8.btrp",
+      "sha256": "200a522a95d457d123992a1e2f69e9ede632114d557a4faee7fd3f21bd5387c8",
+      "size": 5218,
+      "year": 2027
+    }
+  }
+}
