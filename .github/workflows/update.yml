@@ -7,6 +7,7 @@ on:
   schedule:
     - cron: "0 1 * 1 *" # every day in January, 04:00 Amman
     - cron: "0 1 1 * *" # 1st of every month
+    - cron: "30 19 31 12 *" # 31 December, 22:30 Amman
   workflow_dispatch:
 
 permissions:
