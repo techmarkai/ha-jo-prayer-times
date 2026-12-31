@@ -42,6 +42,8 @@ jobs:
       # Belal prayer boards download belal/ from this repository. A separate
       # step because the one above exits early when the data is unchanged.
       - name: Publish the Belal tables and manual package
+        # even if the scrape failed: the data may already be complete
+        if: ${{ !cancelled() }}
         run: |
           python publisher/publish_year.py --dist-repo . --folder belal
           git add belal
