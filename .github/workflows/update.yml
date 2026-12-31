@@ -6,8 +6,10 @@ name: Update prayer times
 on:
   schedule:
     - cron: "0 1 * 1 *" # every day in January, 04:00 Amman
+    # Awqaf often times out from GitHub, so try many times around New Year.
+    - cron: "15 */2 1-7 1 *" # every 2 hours, 1-7 January
     - cron: "0 1 1 * *" # 1st of every month
-    - cron: "30 19-23 31 12 *" # 31 December, 22:30 Amman
+    - cron: "30 12-23 31 12 *" # 31 December, hourly from 15:30 Amman
   workflow_dispatch:
 
 permissions:
